@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import {connectDB} from "../../../../lib/mongodb"; // adjust path if needed
+import connectDB from "../../../../lib/mongodb"; // adjust path if needed
 import GeneralNotification from "../../../../models/GeneralNotification";
 
 export async function GET() {

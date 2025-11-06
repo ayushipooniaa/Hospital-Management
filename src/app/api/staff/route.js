@@ -1,4 +1,4 @@
-import { connectDB } from "../../../../lib/mongodb";  // use one connection helper
+import connectDB  from "../../../../lib/mongodb";  // use one connection helper
 import Staff from "../../../../models/Staff";
 import { NextResponse } from "next/server";
 export async function GET() {

@@ -1,0 +1,7 @@
+{
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js",
+  "/Home/page": "app/Home/page.js",
+  "/Home/HomeAdmin/page": "app/Home/HomeAdmin/page.js",
+  "/prompt/page": "app/prompt/page.js"
+}

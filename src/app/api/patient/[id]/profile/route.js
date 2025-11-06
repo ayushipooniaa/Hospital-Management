@@ -1,6 +1,6 @@
 // /api/patient/[id]/profile/route.js
 import { NextResponse } from "next/server";
-import { connectDB } from "../../../../../../lib/mongodb";
+import  connectDB  from "../../../../../../lib/mongodb";
 import Patient from "../../../../../../models/Patient";
 import Room from "../../../../../../models/Room";
 

@@ -1,4 +1,4 @@
-import { connectDB } from "../../../../../lib/mongodb";
+import  connectDB  from "../../../../../lib/mongodb";
 import Report from "../../../../../models/reports";
 import { NextResponse } from "next/server";
 

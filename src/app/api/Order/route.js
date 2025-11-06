@@ -1,5 +1,5 @@
 // import { connectDB } from "../../../../lib/mongodb";
-import { connectDB } from "../../../../lib/mongodb";
+import connectDB  from "../../../../lib/mongodb";
 import Order from "../../../../models/orderFood";
 import Room from "../../../../models/Room";
 import { NextResponse } from "next/server";

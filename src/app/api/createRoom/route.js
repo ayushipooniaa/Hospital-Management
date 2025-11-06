@@ -1,4 +1,4 @@
-import { connectDB } from "../../../../lib/mongodb";
+import connectDB  from "../../../../lib/mongodb";
 import Room from "../../../../models/Room";
 
 export async function POST(req) {

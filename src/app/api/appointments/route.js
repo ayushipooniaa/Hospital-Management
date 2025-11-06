@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { connectDB } from "../../../../lib/mongodb";
+import  connectDB  from "../../../../lib/mongodb";
 import Appointment from "../../../../models/Appointment";
 export async function POST(req) {
   try {

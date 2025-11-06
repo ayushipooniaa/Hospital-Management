@@ -1,5 +1,5 @@
 // app/api/doctor/login/route.js (or similar path)
-import { connectDB } from "../../../../../lib/mongodb";
+import  connectDB  from "../../../../../lib/mongodb";
 import Doctor from "../../../../../models/Doctors";
 import { NextResponse } from "next/server";
 
